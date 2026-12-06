@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Anatomy of an ESCO entry and a SFIA entry</title>
+  <desc>Two cards side by side. The left card, in cyan, is an ESCO skill entry with fields: preferred label, alternative labels, description, skill type, related occupations and URI. The right card, in lime, is a SFIA skill entry with fields: name and code, skill description, levels from 1 to 7, level descriptions and generic attributes.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="40" width="340" height="340" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="210" y="80" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">ESCO skill entry</text>
+  <line x1="60" y1="95" x2="360" y2="95" stroke="#02375B" stroke-width="2"/>
+  <text x="60" y="130" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Preferred label</text>
+  <text x="60" y="165" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Alternative labels</text>
+  <text x="60" y="200" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Description</text>
+  <text x="60" y="235" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Skill type</text>
+  <text x="60" y="270" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Related occupations</text>
+  <text x="60" y="305" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">URI (unique identifier)</text>
+  <text x="60" y="350" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Record the ESCO version used</text>
+  <rect x="420" y="40" width="340" height="340" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="590" y="80" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">SFIA skill entry</text>
+  <line x1="440" y1="95" x2="740" y2="95" stroke="#02375B" stroke-width="2"/>
+  <text x="440" y="130" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Name and code</text>
+  <text x="440" y="165" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Skill description</text>
+  <text x="440" y="200" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Levels (1 to 7, where defined)</text>
+  <text x="440" y="235" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Level description per level</text>
+  <text x="440" y="270" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Generic attributes</text>
+  <text x="440" y="350" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Check licence terms before copying</text>
+</svg>

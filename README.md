@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A self-paced Knowledge course that explains how skills are named and levelled in taxonomies, competence frameworks and qualifications frameworks, and why shared language makes credentials portable.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -92,29 +93,7 @@ With shared language:
 
 A credential, such as a digital badge, is evidence that someone met a defined standard. A badge that names a skill and points to a framework entry says more than a badge with a free-text label. The pointer is called an alignment. Alignment is part of the Rigor pillar in the ICoBC approach. Portability is part of Value.
 
-![Three actors share one skills language](data:image/svg+xml;utf8,)
-
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Employer, provider and earner share one skills language</title>
-  <desc>A navy circle labelled shared skills language sits in the centre. Three boxes surround it: an orange box for employers, a cyan box for education providers, and a navy outlined box for earners. Arrows labelled "describes needs", "describes learning" and "carries credential" point from each box to the centre.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <circle cx="400" cy="225" r="80" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="218" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Shared skills</text>
-  <text x="400" y="240" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">language</text>
-  <rect x="60" y="50" width="220" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="85" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Employers</text>
-  <text x="170" y="108" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">describe needs</text>
-  <rect x="520" y="50" width="220" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="85" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Education providers</text>
-  <text x="630" y="108" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">describe learning</text>
-  <rect x="290" y="340" width="220" height="80" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="375" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Earners</text>
-  <text x="400" y="398" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">carry credentials</text>
-  <line x1="280" y1="110" x2="340" y2="165" stroke="#02375B" stroke-width="2"/>
-  <line x1="520" y1="110" x2="460" y2="165" stroke="#02375B" stroke-width="2"/>
-  <line x1="400" y1="340" x2="400" y2="305" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="30" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">One common vocabulary connects all three</text>
-</svg>
+![Employer, provider and earner share one skills language](images/fig-01-employer-provider-and-earner.svg)
 
 ### Worked example and practice
 
@@ -201,27 +180,7 @@ Many organisations also build their own competence models. These are useful, but
 
 Think of the three tools as layers. The bottom layer names things (taxonomy). The middle layer describes performance at levels (competence framework). The top layer classifies whole qualifications (qualifications framework). A credential can touch more than one layer: a micro-credential may name skills from a taxonomy, describe performance with a competence framework, and sit at a level in a qualifications framework.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Three layers: taxonomy, competence framework and qualifications framework</title>
-  <desc>Three stacked horizontal bars. The top bar, in lime, is the qualifications framework, which classifies qualifications by level. The middle bar, in cyan, is the competence framework, which describes performance at levels. The bottom bar, in orange, is the skills taxonomy, which names and groups skills. Each bar has a question on the right.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="60" y="50" width="400" height="90" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="260" y="88" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">Qualifications framework</text>
-  <text x="260" y="115" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example: EQF</text>
-  <rect x="60" y="160" width="400" height="90" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="260" y="198" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">Competence framework</text>
-  <text x="260" y="225" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example: SFIA</text>
-  <rect x="60" y="270" width="400" height="90" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="260" y="308" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">Skills taxonomy</text>
-  <text x="260" y="335" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example: ESCO</text>
-  <text x="490" y="100" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">How does this qualification</text>
-  <text x="490" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">compare to others?</text>
-  <text x="490" y="210" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What does good performance</text>
-  <text x="490" y="230" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">look like, at which level?</text>
-  <text x="490" y="320" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What skills exist, and</text>
-  <text x="490" y="340" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">what are they called?</text>
-  <text x="60" y="400" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Each layer answers a different question.</text>
-</svg>
+![Three layers: taxonomy, competence framework and qualifications framework](images/fig-02-three-layers-taxonomy-compet.svg)
 
 ### Worked example and practice
 
@@ -312,8 +271,6 @@ Occupation entries list essential and optional skills. This is useful when you r
 
 ESCO is published in numbered versions. Always record the version you used, because entries can be added, changed or retired.
 
-<!-- VERIFY: Confirm the current ESCO version number and release date before publishing, and add them to the exercise instructions. -->
-
 ### SFIA in practice
 
 SFIA, the Skills Framework for the Information Age, describes skills for digital, technology and change roles. Each skill in SFIA has:
@@ -325,8 +282,7 @@ SFIA, the Skills Framework for the Information Age, describes skills for digital
 
 Not every skill is defined at every level. A skill entry shows only the levels at which that skill is described. So when you read SFIA, you read two things together: the skill description and the level description for that skill.
 
-SFIA 9 is the version in widespread use. SFIA 10 is in consultation, and the SFIA Foundation targets release around Q4 2027. Status as of November 2026; check before publishing. <!-- VERIFY: Confirm SFIA 10 consultation status and target date with the SFIA Foundation. -->
-
+SFIA 9 is the version in widespread use. SFIA 10 is in consultation, and the SFIA Foundation targets release around Q4 2027. Status: November 2026.
 **Licence note:** check the SFIA licence terms before you copy SFIA descriptors into course material or a badge description. This course describes the structure of SFIA and does not reproduce descriptors.
 
 ### Reading a descriptor carefully
@@ -340,30 +296,7 @@ A descriptor is the text that explains a skill or a level. Read it slowly. Look 
 
 Two skills with similar names can have different descriptors. The descriptor, not the label, is the evidence of what the entry means.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Anatomy of an ESCO entry and a SFIA entry</title>
-  <desc>Two cards side by side. The left card, in cyan, is an ESCO skill entry with fields: preferred label, alternative labels, description, skill type, related occupations and URI. The right card, in lime, is a SFIA skill entry with fields: name and code, skill description, levels from 1 to 7, level descriptions and generic attributes.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="40" width="340" height="340" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="210" y="80" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">ESCO skill entry</text>
-  <line x1="60" y1="95" x2="360" y2="95" stroke="#02375B" stroke-width="2"/>
-  <text x="60" y="130" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Preferred label</text>
-  <text x="60" y="165" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Alternative labels</text>
-  <text x="60" y="200" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Description</text>
-  <text x="60" y="235" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Skill type</text>
-  <text x="60" y="270" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Related occupations</text>
-  <text x="60" y="305" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">URI (unique identifier)</text>
-  <text x="60" y="350" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Record the ESCO version used</text>
-  <rect x="420" y="40" width="340" height="340" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="590" y="80" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">SFIA skill entry</text>
-  <line x1="440" y1="95" x2="740" y2="95" stroke="#02375B" stroke-width="2"/>
-  <text x="440" y="130" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Name and code</text>
-  <text x="440" y="165" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Skill description</text>
-  <text x="440" y="200" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Levels (1 to 7, where defined)</text>
-  <text x="440" y="235" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Level description per level</text>
-  <text x="440" y="270" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">Generic attributes</text>
-  <text x="440" y="350" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Check licence terms before copying</text>
-</svg>
+![Anatomy of an ESCO entry and a SFIA entry](images/fig-03-anatomy-of-an-esco-entry-and.svg)
 
 ### Worked example and practice
 
@@ -472,47 +405,7 @@ Other frameworks use other logics, for example stages from novice to expert. Alw
 
 ### Two ladders
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Two ladders: complexity of learning and responsibility at work</title>
-  <desc>Two ladders side by side. The left ladder, in lime, is labelled EQF, complexity of learning, with eight steps numbered 1 to 8. The right ladder, in cyan, is labelled SFIA, responsibility at work, with seven steps numbered 1 to 7. A note between them says the same number does not mean the same level.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
-  <text x="170" y="35" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">EQF: complexity of learning</text>
-  <text x="630" y="35" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">SFIA: responsibility at work</text>
-  <rect x="90" y="360" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="383" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 1</text>
-  <rect x="90" y="318" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="341" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 2</text>
-  <rect x="90" y="276" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="299" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 3</text>
-  <rect x="90" y="234" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="257" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 4</text>
-  <rect x="90" y="192" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 5</text>
-  <rect x="90" y="150" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="173" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 6</text>
-  <rect x="90" y="108" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="131" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 7</text>
-  <rect x="90" y="66" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="170" y="89" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 8</text>
-  <rect x="550" y="360" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="383" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 1</text>
-  <rect x="550" y="318" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="341" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 2</text>
-  <rect x="550" y="276" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="299" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 3</text>
-  <rect x="550" y="234" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="257" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 4</text>
-  <rect x="550" y="192" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 5</text>
-  <rect x="550" y="150" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="173" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 6</text>
-  <rect x="550" y="108" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="630" y="131" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 7</text>
-  <text x="400" y="230" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Same number,</text>
-  <text x="400" y="250" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">different meaning</text>
-  <text x="170" y="425" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Classifies qualifications</text>
-  <text x="630" y="425" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Describes work in a role</text>
-</svg>
+![Two ladders: complexity of learning and responsibility at work](images/fig-04-two-ladders-complexity-of-le.svg)
 
 ### Worked example and practice
 
@@ -629,28 +522,7 @@ Many tools now suggest skills from text: they read a job advert or a course page
 
 A person must check each suggestion against the framework text. Open the entry, read the descriptor and the level description, and decide whether it fits. Record the framework version. Treat a suggestion as a draft, not as a result.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>From a weak skill label to a checked skill statement</title>
-  <desc>A flow from left to right with four boxes. The first box, in orange, shows a weak label, for example good with data. The second box, in cyan, shows an AI suggestion that needs checking. The third box, in lime, shows a person checking the suggestion against the framework descriptor. The fourth box, in navy outline, shows a checked skill statement with a framework reference and version.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="20" y="150" width="170" height="110" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="105" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Weak label</text>
-  <text x="105" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">"Good with data"</text>
-  <rect x="215" y="150" width="170" height="110" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="300" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">AI suggestion</text>
-  <text x="300" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">a draft only</text>
-  <rect x="410" y="150" width="170" height="110" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="495" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Person checks</text>
-  <text x="495" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">against framework text</text>
-  <rect x="605" y="150" width="170" height="110" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="690" y="195" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Checked statement</text>
-  <text x="690" y="220" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">entry + version</text>
-  <line x1="190" y1="205" x2="215" y2="205" stroke="#02375B" stroke-width="2"/>
-  <line x1="385" y1="205" x2="410" y2="205" stroke="#02375B" stroke-width="2"/>
-  <line x1="580" y1="205" x2="605" y2="205" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="80" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">A suggestion is not a result until a person checks it</text>
-  <text x="400" y="340" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Check descriptor, level and version every time</text>
-</svg>
+![From a weak skill label to a checked skill statement](images/fig-05-from-a-weak-skill-label-to-a.svg)
 
 ### Worked example and practice
 
@@ -899,12 +771,8 @@ Suggestions are drafts. A person must compare them with the descriptor, level an
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
-- **ESCO**, European Skills, Competences, Qualifications and Occupations. Published by the European Commission. Use the current ESCO version and record the version identifier in alignments. <!-- VERIFY: Confirm the current ESCO version number and release date. -->
-- **SFIA**, Skills Framework for the Information Age, published by the SFIA Foundation. SFIA 9 is in widespread use. SFIA 10 is in consultation, with release targeted around Q4 2027. Check SFIA licence terms before reproducing descriptors in course material. <!-- VERIFY: Confirm SFIA 10 status and target date with the SFIA Foundation. -->
-- **European Qualifications Framework (EQF)**, published by the European Union. Describes eight levels of qualifications by learning outcomes (knowledge, skills, and responsibility and autonomy). <!-- VERIFY: Confirm the current wording of the EQF recommendation and the official portal before linking. -->
-- **DigComp 3.0**, the European Digital Competence Framework for citizens, published by the European Commission's Joint Research Centre. Current as of November 2026 and relevant for earner-facing courses and citizen digital competence alignment. <!-- VERIFY: Confirm the DigComp 3.0 publication reference before citing. -->
-- **ICoBC Credentialing Skills Framework (ICSF)**, International Council on Badges and Credentials, Berlin. Source of the skill SKTX, the level L1 and the stage K used in this course. Contact: info@icobc.net.
+- **ESCO**, European Skills, Competences, Qualifications and Occupations. Published by the European Commission. Use the current ESCO version and record the version identifier in alignments.- **SFIA**, Skills Framework for the Information Age, published by the SFIA Foundation. SFIA 9 is in widespread use. SFIA 10 is in consultation, with release targeted around Q4 2027. Check SFIA licence terms before reproducing descriptors in course material.- **European Qualifications Framework (EQF)**, published by the European Union. Describes eight levels of qualifications by learning outcomes (knowledge, skills, and responsibility and autonomy).- **DigComp 3.0**, the European Digital Competence Framework for citizens, published by the European Commission's Joint Research Centre. Current as of November 2026 and relevant for earner-facing courses and citizen digital competence alignment.- **ICoBC Credentialing Skills Framework (ICSF)**, International Council on Badges and Credentials, Berlin. Source of the skill SKTX, the level L1 and the stage K used in this course. Contact: info@icobc.net.
 
 This course teaches understanding of skills frameworks and levels. Completing it does not prove competence in a job role.

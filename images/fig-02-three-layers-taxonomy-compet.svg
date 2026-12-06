@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Three layers: taxonomy, competence framework and qualifications framework</title>
+  <desc>Three stacked horizontal bars. The top bar, in lime, is the qualifications framework, which classifies qualifications by level. The middle bar, in cyan, is the competence framework, which describes performance at levels. The bottom bar, in orange, is the skills taxonomy, which names and groups skills. Each bar has a question on the right.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="60" y="50" width="400" height="90" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="260" y="88" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">Qualifications framework</text>
+  <text x="260" y="115" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example: EQF</text>
+  <rect x="60" y="160" width="400" height="90" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="260" y="198" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">Competence framework</text>
+  <text x="260" y="225" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example: SFIA</text>
+  <rect x="60" y="270" width="400" height="90" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="260" y="308" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" text-anchor="middle">Skills taxonomy</text>
+  <text x="260" y="335" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example: ESCO</text>
+  <text x="490" y="100" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">How does this qualification</text>
+  <text x="490" y="120" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">compare to others?</text>
+  <text x="490" y="210" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What does good performance</text>
+  <text x="490" y="230" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">look like, at which level?</text>
+  <text x="490" y="320" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">What skills exist, and</text>
+  <text x="490" y="340" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">what are they called?</text>
+  <text x="60" y="400" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Each layer answers a different question.</text>
+</svg>

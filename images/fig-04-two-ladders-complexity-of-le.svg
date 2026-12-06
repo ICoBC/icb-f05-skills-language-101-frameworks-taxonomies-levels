@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Two ladders: complexity of learning and responsibility at work</title>
+  <desc>Two ladders side by side. The left ladder, in lime, is labelled EQF, complexity of learning, with eight steps numbered 1 to 8. The right ladder, in cyan, is labelled SFIA, responsibility at work, with seven steps numbered 1 to 7. A note between them says the same number does not mean the same level.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#F1F5F8"/>
+  <text x="170" y="35" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">EQF: complexity of learning</text>
+  <text x="630" y="35" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">SFIA: responsibility at work</text>
+  <rect x="90" y="360" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="383" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 1</text>
+  <rect x="90" y="318" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="341" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 2</text>
+  <rect x="90" y="276" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="299" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 3</text>
+  <rect x="90" y="234" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="257" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 4</text>
+  <rect x="90" y="192" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 5</text>
+  <rect x="90" y="150" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="173" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 6</text>
+  <rect x="90" y="108" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="131" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 7</text>
+  <rect x="90" y="66" width="160" height="34" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="170" y="89" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 8</text>
+  <rect x="550" y="360" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="630" y="383" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 1</text>
+  <rect x="550" y="318" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="630" y="341" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 2</text>
+  <rect x="550" y="276" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="630" y="299" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 3</text>
+  <rect x="550" y="234" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="630" y="257" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 4</text>
+  <rect x="550" y="192" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="630" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 5</text>
+  <rect x="550" y="150" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="630" y="173" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 6</text>
+  <rect x="550" y="108" width="160" height="34" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="630" y="131" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Level 7</text>
+  <text x="400" y="230" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Same number,</text>
+  <text x="400" y="250" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">different meaning</text>
+  <text x="170" y="425" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Classifies qualifications</text>
+  <text x="630" y="425" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Describes work in a role</text>
+</svg>
